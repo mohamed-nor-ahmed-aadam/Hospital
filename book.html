@@ -1,0 +1,664 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css" />
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+    .appointment-hero{
+    width: 100%;
+    height: 60vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url("https://media.istockphoto.com/id/946264212/photo/putting-test-tubes-into-the-holder.jpg?s=612x612&w=0&k=20&c=52iqOMmfsOuDNrX5umocZXjNLgS5ARyHFUF_Ty2987k=");
+     margin-top: 100px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-content h4{
+    color: red;
+    font-size: 25px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.hero-content h1{
+    color: white;
+    font-size: 60px;
+    font-family: Georgia, serif;
+    font-weight: bold;
+}
+    .appointment{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+    background: #f5f9ff;
+}
+
+form{
+    width: 100%;
+    max-width: 1000px;
+}
+
+fieldset{
+    border: 2px solid #0d6efd;
+    border-radius: 10px;
+    padding: 30px;
+    background: #20d3101e;
+}
+
+legend{
+    padding: 8px 20px;
+    background: #0d6efd;
+    color: #fff;
+    border-radius: 5px;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+label{
+    display: block;
+    margin-top: 18px;
+    margin-bottom: 8px;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+input,
+select,
+textarea{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    font-size: 25px;
+    box-sizing: border-box;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+    border-color: #0d6efd;
+}
+
+.gender{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.gender input{
+    width: auto;
+}
+
+.form-buttons{
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+button{
+    flex: 1;
+    padding: 14px;
+    border: none;
+    background: #0d6efd;
+    color: #fff;
+    border-radius: 6px;
+    font-size: 17px;
+    cursor: pointer;
+}
+.gender input[type="radio"]{
+    width: 20px;
+    height: 25px;
+}
+
+button:hover{
+    background: #084298;
+}
+
+.timetable{
+    width:90%;
+    max-width:1200px;
+    margin:80px auto;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.title h2{
+    font-size:42px;
+    color:#0a6ebd;
+    margin-bottom:10px;
+}
+
+.title p{
+    font-size:18px;
+    color:#666;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    overflow:hidden;
+    border-radius:12px;
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+}
+
+thead{
+    background:#0a6ebd;
+    color:#fff;
+}
+
+th{
+    padding:18px;
+    font-size:18px;
+}
+
+td{
+    padding:18px;
+    text-align:center;
+    border-bottom:1px solid #ddd;
+    font-size:17px;
+}
+
+tbody tr:nth-child(even){
+    background:#f8f9fa;
+}
+
+tbody tr:hover{
+    background:#dbeeff;
+    transition:.3s;
+}
+
+/* =====================
+   Mobile Responsive
+===================== */
+
+@media (max-width:768px){
+
+.appointment{
+    padding:40px 15px;
+}
+
+.appointment-hero{
+    height:250px;
+}
+
+.hero-content h1{
+    font-size:38px;
+}
+
+.hero-content h4{
+    font-size:18px;
+}
+
+form{
+    width:100%;
+    max-width:100%;
+}
+
+fieldset{
+    width:100%;
+    padding:20px 15px;
+}
+
+legend{
+    font-size:22px;
+}
+
+label{
+    font-size:18px;
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    font-size:16px;
+}
+
+.gender{
+    gap:10px;
+    flex-wrap:wrap;
+}
+
+.gender input[type="radio"]{
+    transform:scale(1.3);
+}
+
+.form-buttons{
+    flex-direction:column;
+}
+
+.form-buttons button{
+    width:100%;
+    font-size:18px;
+}
+.timetable{
+    width:95%;
+}
+
+.title h2{
+    font-size:30px;
+}
+
+.title p{
+    font-size:16px;
+}
+
+table{
+    display:block;
+    overflow-x:auto;
+    white-space:nowrap;
+}
+
+th{
+    font-size:16px;
+    padding:14px;
+}
+
+td{
+    font-size:15px;
+    padding:14px;
+}
+
+
+}
+/* ===========================
+   CONTACT SECTION
+=========================== */
+
+.contact{
+    width: 100%;
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.contact-title h4{
+    color: red;
+    font-size: 22px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.contact-title h2{
+    color: #1d2c8b;
+    font-size: 40px;
+    margin-bottom: 60px;
+}
+
+.contact-box{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.contact-card{
+    width: 260px;
+    min-height: 220px;
+    background: #0aad4bd0;
+    color: #fff;
+    border-radius: 10px;
+    padding: 30px 20px;
+    transition: .3s;
+}
+
+.contact-card:hover{
+    transform: translateY(-10px);
+}
+
+.contact-card i{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.contact-card h3{
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.contact-card p{
+    font-size: 20px;
+    line-height: 1.8;
+}
+    </style>
+  </head>
+  <body>
+    <header>
+     <div class="logo">
+        <h2><span class="text-red-500">W/wyn</span> <span class="text-white-500">Hospital</span></h2>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="doctors.html">Doctors</a></li>
+        </ul>
+      </nav>
+      <div class="buttons">
+        <a href="book.html" class="btn1">Book Appointment</a>
+      </div>
+    </header>
+    <section class="appointment-hero">
+
+    <div class="hero-content">
+
+        <h4>ALWAYS HERE FOR YOU</h4>
+
+        <h1>Book an Appointment</h1>
+
+    </div>
+
+</section>
+      <section class="appointment">
+
+    <form action="#">
+
+        <fieldset>
+
+            <legend>Book Appointment</legend>
+
+            <!-- Full Name -->
+            <label for="name">Full Name</label>
+            <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your full name"
+                required
+            >
+
+            <!-- Phone -->
+            <label for="phone">Phone Number</label>
+            <input
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="Enter your phone number"
+                required
+            >
+
+            <!-- Email -->
+            <label for="email">Email Address</label>
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email"
+                required
+            >
+
+            <!-- Address -->
+            <label for="address">Address</label>
+            <input
+                type="text"
+                id="address"
+                name="address"
+                placeholder="Enter your address"
+            >
+
+            <!-- Gender -->
+            <label>Gender</label>
+
+            <div class="gender">
+
+                <input type="radio" id="male" name="gender">
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender">
+                <label for="female">Female</label>
+
+            </div>
+
+            <!-- Date -->
+            <label for="date">Appointment Date</label>
+            <input
+                type="date"
+                id="date"
+                name="date"
+                required
+            >
+
+            <!-- Time -->
+            <label for="time">Appointment Time</label>
+            <input
+                type="time"
+                id="time"
+                name="time"
+                required
+            >
+
+            <!-- Department -->
+            <label for="department">Select Department</label>
+
+            <select id="department" name="department">
+
+                <option value="">Choose Department</option>
+                <option>Cardiology</option>
+                <option>Neurology</option>
+                <option>Pediatrics</option>
+                <option>Orthopedics</option>
+                <option>Dermatology</option>
+                <option>Dentistry</option>
+                <option>Gynecology</option>
+                <option>Ophthalmology</option>
+                <option>General Surgery</option>
+                <option>Emergency</option>
+
+            </select>
+
+            <!-- Doctor -->
+            <label for="doctor">Preferred Doctor</label>
+            <input
+                type="text"
+                id="doctor"
+                name="doctor"
+                placeholder="Doctor name (Optional)"
+            >
+
+            <!-- Message -->
+            <label for="message">Additional Message</label>
+
+            <textarea
+                id="message"
+                name="message"
+                rows="6"
+                placeholder="Write your message here..."
+            ></textarea>
+
+            <!-- Buttons -->
+            <div class="form-buttons">
+
+                <button type="submit">Book Appointment</button>
+
+                <button type="reset">Reset</button>
+
+            </div>
+
+        </fieldset>
+
+    </form>
+
+</section>
+    </section>
+    <section class="contact">
+
+    <div class="contact-title">
+        <h4>GET IN TOUCH</h4>
+        <h2>Contact Us</h2>
+    </div>
+
+    <div class="contact-box">
+
+        <div class="contact-card">
+            <i class="fa-solid fa-phone"></i>
+            <h3>EMERGENCY</h3>
+            <p>+252 61 2877778</p>
+        </div>
+
+        <div class="contact-card">
+            <i class="fa-solid fa-location-dot"></i>
+            <h3>LOCATION</h3>
+            <p>W/weyn, Shabelada-hoose<br>MUURI, Somalia</p>
+        </div>
+
+        <div class="contact-card">
+            <i class="fa-regular fa-envelope"></i>
+            <h3>EMAIL US</h3>
+            <p>W/weynhospital@gmail.com</p>
+        </div>
+
+        <div class="contact-card">
+            <i class="fa-regular fa-clock"></i>
+            <h3>WORKING HOURS</h3>
+            <p>We are open 24/7</p>
+        </div>
+
+    </div>
+
+
+</section>
+<!-- =========================
+      Hospital Time Table
+========================= -->
+
+<section class="timetable">
+
+    <div class="title">
+        <h2>Hospital Time Table</h2>
+        <p>Weekly Doctors Schedule</p>
+    </div>
+
+    <table>
+
+        <thead>
+
+            <tr>
+                <th>Day</th>
+                <th>Time</th>
+                <th>Doctor</th>
+                <th>Department</th>
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+            <tr>
+                <td>Monday</td>
+                <td>8:00 AM - 5:00 PM</td>
+                <td>Dr. Michael Anderson</td>
+                <td>General Medicine</td>
+            </tr>
+
+            <tr>
+                <td>Tuesday</td>
+                <td>8:00 AM - 5:00 PM</td>
+                <td>Dr. Sarah Johnson</td>
+                <td>Pediatrics</td>
+            </tr>
+
+            <tr>
+                <td>Wednesday</td>
+                <td>8:00 AM - 5:00 PM</td>
+                <td>Dr. David Wilson</td>
+                <td>Cardiology</td>
+            </tr>
+
+            <tr>
+                <td>Thursday</td>
+                <td>8:00 AM - 5:00 PM</td>
+                <td>Dr. Emily Brown</td>
+                <td>Orthopedic</td>
+            </tr>
+
+            <tr>
+                <td>Friday</td>
+                <td>8:00 AM - 3:00 PM</td>
+                <td>Dr. Michael Anderson</td>
+                <td>General Medicine</td>
+            </tr>
+
+            <tr>
+                <td>Saturday</td>
+                <td>9:00 AM - 2:00 PM</td>
+                <td>Dr. Sarah Johnson</td>
+                <td>Outpatient Clinic</td>
+            </tr>
+
+            <tr>
+                <td>Sunday</td>
+                <td>Emergency 24/7</td>
+                <td>On Duty Team</td>
+                <td>Emergency Unit</td>
+            </tr>
+
+        </tbody>
+
+    </table>
+
+</section>
+<footer>
+  <footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-box">
+            <h2>W|Weyn Hospital</h2>
+            <p id="p">
+            A center of clinical excellence dedicated <br> to advancing <br>
+            global health through innovative medicine <br>and
+            compassionate care.
+            </p>
+          </div>
+          <div class="footer-box">
+            <h3>Quick Links</h3>
+            <a href="./index.html">Home</a>
+            <a href="./about.html">About</a>
+            <a href="./services.html">Service</a>
+            <a href="./contact.html">Doctors</a>
+        </div>
+         <div class="footer-box contact">
+            <h3>Contact Us</h3>
+            <p style="text-align: left;">tell:61 9 00 99 00</p>
+            <p>HospitalW/weyn@gmail.com</p>
+        </div>
+      </div>
+      <!-- social media -->
+      <div id="social-media">
+        <div class="fac"><i class="fa-brands fa-facebook-f"></i></div>
+        <div class="what"><i class="fa-brands fa-whatsapp"></i></div>
+        <div class="twi" ><i class="fa-brands fa-x-twitter"></i></div>
+        
+        </div>
+ <hr>
+<div class="footer-bottom">
+       <h2><p>© 2026 W|Weyn Hospital. All Rights Reserved.</p></h2>
+          
+    </div>
+
+</footer>
+  
+  </body>
+</html>

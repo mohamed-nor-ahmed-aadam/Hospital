@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title></title>
+<link rel="stylesheet" href="./style.css">
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+ <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<style>
+
+
+  /* Hero / Title Section */
+  .hero-section {
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    padding: 40px;
+    gap: 20px;
+  }
+
+  .hero-text {
+    max-width: 600px;
+  }
+
+  .hero-text h1 {
+    font-size: 32px;
+    color: #1653c7;
+    margin-bottom: 15px;
+    line-height: 1.3;
+  }
+
+  .hero-text p {
+    font-size: 14px;
+    color: #555555;
+    line-height: 1.6;
+  }
+
+  .filter-box {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #ffffff;
+    padding: 10px 18px;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+    font-size: 14px;
+    color: #333333;
+    white-space: nowrap;
+  }
+
+  /* Doctors Section */
+  .doctors-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 0 40px 50px 40px;
+    justify-content: center;
+  }
+
+  .doctor-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    width: 520px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  }
+
+  .doctor-card.featured {
+    border: 2px solid #1653c7;
+  }
+
+  .doctor-img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+  }
+
+  .doctor-info {
+    padding: 18px;
+  }
+
+  .doctor-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .doctor-name {
+    font-size: 17px;
+    font-weight: bold;
+    color: #1a1a2e;
+    margin-bottom: 4px;
+  }
+
+  .doctor-specialty {
+    font-size: 13px;
+    color: #1653c7;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+
+  .experience-badge {
+    background-color: #d9f7e8;
+    color: #12a150;
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 20px;
+    white-space: nowrap;
+  }
+
+  .doctor-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin: 10px 0 15px 0;
+  }
+
+  .doctor-contact p {
+    font-size: 13px;
+    color: #555555;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .doctor-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .social-icons {
+    display: flex;
+    gap: 12px;
+    font-size: 14px;
+    color: #777777;
+  }
+
+  .appointment-btn {
+    background-color: #1653c7;
+    color: #ffffff;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 6px;
+    font-size: 13px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+  }
+
+  /* Responsive - Mobile */
+  @media (max-width: 768px) {
+    .header {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 15px;
+      padding: 15px 20px;
+    }
+
+    .nav-links {
+      flex-direction: column;
+      gap: 10px;
+      width: 100%;
+    }
+
+    .book-btn {
+      width: 100%;
+      text-align: center;
+    }
+
+    .hero-section {
+      flex-direction: column;
+      padding: 20px;
+    }
+
+    .hero-text h1 {
+      font-size: 26px;
+    }
+
+    .filter-box {
+      width: 100%;
+      justify-content: center;
+    }
+
+    .doctors-section {
+      flex-direction: column;
+      align-items: center;
+      padding: 0 20px 30px 20px;
+    }
+
+    .doctor-card {
+      width: 100%;
+      max-width: 400px;
+    }
+  }
+</style>
+</head>
+<body>
+
+ 
+
+  <!-- Header -->
+  <header>
+      <div class="logo">
+        <h2><span class="text-red-500">W/wyn</span> <span class="text-white-500">Hospital</span></h2>
+      </div>
+
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="doctors.html">Dotors</a></li>
+        </ul>
+      </nav>
+
+      <div class="buttons">
+        <a href="book.html" class="btn1">Book Appointment</a>
+      </div>
+    </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-text">
+      <h1>Dhakhaatiirteena Takhasuska leh</h1>
+      <p>Kooxdayada caafimaadka ee caalamiga ah waxay u heellan yihiin bixinta daryeelka ugu tayada sarreeya, iyagoo isticmaalaya tiknoolajiyadda ugu dambaysa iyo naxariista bini'aadannimo.</p>
+    </div>
+    <div class="filter-box">
+      <select id="department" name="department">
+
+                <option value="">Choose Department</option>
+                <option>Cardiology</option>
+                <option>Neurology</option>
+                <option>Pediatrics</option>
+                <option>Orthopedics</option>
+                <option>Dermatology</option>
+                <option>Dentistry</option>
+                <option>Gynecology</option>
+                <option>Ophthalmology</option>
+                <option>General Surgery</option>
+                <option>Emergency</option>
+
+            </select>
+
+      
+    </div>
+  </section>
+
+  <!-- Doctors Section -->
+  <section class="doctors-section">
+
+    <!-- Doctor 1 -->
+    <div class="doctor-card featured">
+      <img class="doctor-img" src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fGRvY3RvcnxlbnwwfHwwfHx8MA%3D%3D" alt="Kooxda Dhakhaatiirta">
+      <div class="doctor-info">
+        <div class="doctor-top">
+          <div>
+            <div class="doctor-name">Dr. Cabdullahi Maxamed</div>
+            <div class="doctor-specialty">Takhasuska Wadnaha</div>
+          </div>
+          <span class="experience-badge">15+ Sano</span>
+        </div>
+        <div class="doctor-contact">
+          <p><i class="fa-solid fa-envelope"></i> abdullahi.m@stmarina.so</p>
+          <p><i class="fa-solid fa-phone"></i> +252 61 123 4567</p>
+        </div>
+        <div class="doctor-bottom">
+          <div class="social-icons">
+            <span><i class="fa-solid fa-globe"></i></span>
+            <span><i class="fa-solid fa-phone-volume"></i></span>
+          </div>
+          <a href="./book.html" class="appointment-btn">Appointment</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Doctor 2 -->
+    <div class="doctor-card">
+      <img class="doctor-img" src="https://images.unsplash.com/photo-1659353888906-adb3e0041693?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mjh8fGRvY3RvcnxlbnwwfHwwfHx8MA%3D%3D" alt="Dr. Sahra Faarax">
+      <div class="doctor-info">
+        <div class="doctor-top">
+          <div>
+            <div class="doctor-name">Dr. Sahra Faarax</div>
+            <div class="doctor-specialty">Takhasuska Carruurta</div>
+          </div>
+          <span class="experience-badge">10+ Sano</span>
+        </div>
+        <div class="doctor-contact">
+          <p><i class="fa-solid fa-envelope"></i> sahra.f@stmarina.so</p>
+          <p><i class="fa-solid fa-phone"></i>+252 61 765 4321</p>
+        </div>
+        <div class="doctor-bottom">
+          <div class="social-icons">
+            <span><i class="fa-solid fa-globe"></i></span>
+            <span><i class="fa-solid fa-phone-volume"></i></span>
+          </div>
+          <a href="./book.html" class="appointment-btn">Appointment</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Doctor 3 -->
+    <div class="doctor-card">
+      <img class="doctor-img" src="https://plus.unsplash.com/premium_photo-1661492071612-98d26885614a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OTN8fGRvY3RvcnxlbnwwfHwwfHx8MA%3D%3D" alt="Dr. Maxamuud Cali">
+      <div class="doctor-info">
+        <div class="doctor-top">
+          <div>
+            <div class="doctor-name">Dr. Maxamuud Cali</div>
+            <div class="doctor-specialty">Takhasuska Qalliinka</div>
+          </div>
+          <span class="experience-badge">20+ Sano</span>
+        </div>
+        <div class="doctor-contact">
+          <p><i class="fa-solid fa-envelope"></i> m.ali@stmarina.so</p>
+          <p><i class="fa-solid fa-phone"></i>+252 61 999 8888</p>
+        </div>
+        <div class="doctor-bottom">
+          <div class="social-icons">
+            <span><i class="fa-solid fa-globe"></i></span>
+            <span><i class="fa-solid fa-phone-volume"></i></span>
+          </div>
+          <a href="./book.html" class="appointment-btn">Appointment</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Doctor 4 -->
+    <div class="doctor-card">
+      <img class="doctor-img" src="https://images.unsplash.com/photo-1612276529731-4b21494e6d71?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8ODN8fGRvY3RvcnxlbnwwfHwwfHx8MA%3D%3D" alt="Dr. Faadumo Xasan">
+      <div class="doctor-info">
+        <div class="doctor-top">
+          <div>
+            <div class="doctor-name">Dr. Faadumo Xasan</div>
+            <div class="doctor-specialty">Takhasuska Maskaxda</div>
+          </div>
+          <span class="experience-badge">8+ Sano</span>
+        </div>
+        <div class="doctor-contact">
+          <p><i class="fa-solid fa-envelope"></i> faadumo.h@stmarina.so</p>
+          <p><i class="fa-solid fa-phone"></i>+252 61 222 3344</p>
+        </div>
+        <div class="doctor-bottom">
+          <div class="social-icons">
+            <span><i class="fa-solid fa-globe"></i></span>
+            <span><i class="fa-solid fa-phone-volume"></i></span>
+          </div>
+          <a href="./book.html" class="appointment-btn">Appointment</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Doctor 5 -->
+    <div class="doctor-card">
+      <img class="doctor-img" src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NTR8fGRvY3RvcnxlbnwwfHwwfHx8MA%3D%3D">
+      <div class="doctor-info">
+        <div class="doctor-top">
+          <div>
+            <div class="doctor-name">Dr. Yuusuf Ibraahim</div>
+            <div class="doctor-specialty">Takhasuska Maqaarka</div>
+          </div>
+          <span class="experience-badge">12+ Sano</span>
+        </div>
+        <div class="doctor-contact">
+          <p><i class="fa-solid fa-envelope"></i> yusuf.i@stmarina.so</p>
+          <p><i class="fa-solid fa-phone"></i> +252 61 555 6677</p>
+        </div>
+        <div class="doctor-bottom">
+          <div class="social-icons">
+            <span><i class="fa-solid fa-globe"></i></span>
+            <span><i class="fa-solid fa-phone-volume"></i></span>
+          </div>
+          <a href="./book.html" class="appointment-btn">Appointment</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Doctor 6 -->
+    <div class="doctor-card">
+      <img class="doctor-img" src="https://plus.unsplash.com/premium_photo-1681996428751-93e0294fe98d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NjF8fGRvY3RvcnxlbnwwfHwwfHx8MA%3D%3D" alt="Dr. Amiina Cabdi">
+      <div class="doctor-info">
+        <div class="doctor-top">
+          <div>
+            <div class="doctor-name">Dr. Amiina Cabdi</div>
+            <div class="doctor-specialty">Takhasuska Dhalmada</div>
+          </div>
+          <span class="experience-badge">9+ Sano</span>
+        </div>
+        <div class="doctor-contact">
+          <p><i class="fa-solid fa-envelope"></i> amiina.a@stmarina.so</p>
+          <p><i class="fa-solid fa-phone"></i>+252 61 777 8899</p>
+        </div>
+        <div class="doctor-bottom">
+          <div class="social-icons">
+            <span><i class="fa-solid fa-globe"></i></span>
+            <span><i class="fa-solid fa-phone-volume"></i></span>
+          </div>
+          <a href="./book.html" class="appointment-btn">Appointment</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Doctor 7 -->
+    <div class="doctor-card">
+      <img class="doctor-img" src="https://images.unsplash.com/photo-1758691461513-88a0aef72160?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjcxfHxkb2N0b3J8ZW58MHx8MHx8fDA%3D" alt="Dr. Cabdiraxmaan Nuur">
+      <div class="doctor-info">
+        <div class="doctor-top">
+          <div>
+            <div class="doctor-name">Dr. Cabdiraxmaan Nuur</div>
+            <div class="doctor-specialty">Takhasuska Lafaha</div>
+          </div>
+          <span class="experience-badge">14+ Sano</span>
+        </div>
+        <div class="doctor-contact">
+          <p><i class="fa-solid fa-envelope"></i> abdirahman.n@stmarina.so</p>
+          <p><i class="fa-solid fa-phone"></i>+252 61 444 5566</p>
+        </div>
+        <div class="doctor-bottom">
+          <div class="social-icons">
+            <span><i class="fa-solid fa-globe"></i></span>
+            <span><i class="fa-solid fa-phone-volume"></i></span>
+          </div>
+          <a href="./book.html" class="appointment-btn">Appointment</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Doctor 8 -->
+    <div class="doctor-card">
+      <img class="doctor-img" src="https://plus.unsplash.com/premium_photo-1661422067312-e54baf69b82b?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjY1fHxkb2N0b3J8ZW58MHx8MHx8fDA%3D">
+      <div class="doctor-info">
+        <div class="doctor-top">
+          <div>
+            <div class="doctor-name">Dr. Xaliima Warsame</div>
+            <div class="doctor-specialty">Takhasuska Indhaha</div>
+          </div>
+          <span class="experience-badge">7+ Sano</span>
+        </div>
+        <div class="doctor-contact">
+          <p><i class="fa-solid fa-envelope"></i>xaliima.w@stmarina.so</p>
+          <p><i class="fa-solid fa-phone"></i>+252 61 333 2211</p>
+        </div>
+        <div class="doctor-bottom">
+          <div class="social-icons">
+           <span><i class="fa-solid fa-globe"></i></span>
+            <span><i class="fa-solid fa-phone-volume"></i></span>
+          </div>
+          <a href="./book.html" class="appointment-btn">Appointment</a>
+        </div>
+      </div>
+    </div>
+
+  </section>
+  <footer>
+  <footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-box">
+            <h2>W|Weyn Hospital</h2>
+            <p id="p">
+            A center of clinical excellence dedicated <br> to advancing <br>
+            global health through innovative medicine <br>and
+            compassionate care.
+            </p>
+          </div>
+          <div class="footer-box">
+            <h3>Quick Links</h3>
+            <a href="./index.html">Home</a>
+            <a href="./about.html">About</a>
+            <a href="./services.html">Service</a>
+            <a href="doctors.html">Dotors</a>
+        </div>
+         <div class="footer-box contact">
+            <h3>Contact Us</h3>
+            <p style="text-align: left;">tell:61 9 00 99 00</p>
+            <p>HospitalW/weyn@gmail.com</p>
+        </div>
+      </div>
+      <!-- social media -->
+      <div id="social-media">
+        <div class="fac"><i class="fa-brands fa-facebook-f"></i></div>
+        <div class="what"><i class="fa-brands fa-whatsapp"></i></div>
+        <div class="twi" ><i class="fa-brands fa-x-twitter"></i></div>
+        
+        </div>
+ <hr>
+<div class="footer-bottom">
+       <h2><p>© 2026 W|Weyn Hospital. All Rights Reserved.</p></h2>
+          
+    </div>
+
+</footer>
+
+
+</body>
+</html>
